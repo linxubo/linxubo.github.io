@@ -13,7 +13,7 @@ We are a research group (2018.01~now) focusing on **Molecular Simulation & Desig
 <blockquote style="border-left: 4px solid #d1242f; padding-left: 12px; color: #d1242f; font-weight: bold;">
   <p>Notice:</p>
   <p>We are not accepting international students for 2027.</p>
-  <p>Students whose sole goal is the degree certificate and who rely entirely on AI agents are not suitable.</p>
+  <p>Student whose sole goal is the degree certificate and who relies entirely on AI agents is not suitable for us.</p>
 </blockquote>
 
 Our interests include but not limited to:
