@@ -10,8 +10,9 @@ permalink: /
 
 We are a research group (2018.01~now) focusing on **Molecular Simulation & Design (MSD)** in [School of Engineering Medicine](http://ygy.buaa.edu.cn/), [Beihang University (BUAA)](https://www.buaa.edu.cn), Beijing, China. 
 
-**We are not accepting international students for 2027.**
-**Student whose sole goal is the degree certificate and who relies entirely on AI agents is not suitable for our group.**
+${\color{red}\textbf{We are not accepting international students for 2027.}}$
+
+${\color{red}\textbf{Student whose sole goal is the degree certificate and who relies entirely on AI agents is not suitable for our group.}}$
 
 Our interests include but not limited to:
 
