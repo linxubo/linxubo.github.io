@@ -15,6 +15,11 @@ We are a research group (2018.01~now) focusing on **Molecular Simulation & Desig
 >
 > **Students whose sole goal is the degree certificate and who rely entirely on AI agents are not suitable for our group.**
 
+${\color{red}\text{NOTICE: We are not accepting international students for 2027.}}$
+
+${\color{red}\text{Students whose sole goal is the degree certificate}}$
+${\color{red}\text{and who rely entirely on AI agents are not suitable.}}$
+
 Our interests include but not limited to:
 
 1. Performing Molecular Simulations to Reveal the Melocular Mechanisms for the Structure and Dynamics of Cell Membrane.
